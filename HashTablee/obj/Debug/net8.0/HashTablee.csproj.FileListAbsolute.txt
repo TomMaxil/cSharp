@@ -1,0 +1,14 @@
+C:\Users\PC\Documents\C# code\HashTablee\bin\Debug\net8.0\HashTablee.exe
+C:\Users\PC\Documents\C# code\HashTablee\bin\Debug\net8.0\HashTablee.deps.json
+C:\Users\PC\Documents\C# code\HashTablee\bin\Debug\net8.0\HashTablee.runtimeconfig.json
+C:\Users\PC\Documents\C# code\HashTablee\bin\Debug\net8.0\HashTablee.dll
+C:\Users\PC\Documents\C# code\HashTablee\bin\Debug\net8.0\HashTablee.pdb
+C:\Users\PC\Documents\C# code\HashTablee\obj\Debug\net8.0\HashTablee.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Documents\C# code\HashTablee\obj\Debug\net8.0\HashTablee.AssemblyInfoInputs.cache
+C:\Users\PC\Documents\C# code\HashTablee\obj\Debug\net8.0\HashTablee.AssemblyInfo.cs
+C:\Users\PC\Documents\C# code\HashTablee\obj\Debug\net8.0\HashTablee.csproj.CoreCompileInputs.cache
+C:\Users\PC\Documents\C# code\HashTablee\obj\Debug\net8.0\HashTablee.dll
+C:\Users\PC\Documents\C# code\HashTablee\obj\Debug\net8.0\refint\HashTablee.dll
+C:\Users\PC\Documents\C# code\HashTablee\obj\Debug\net8.0\HashTablee.pdb
+C:\Users\PC\Documents\C# code\HashTablee\obj\Debug\net8.0\HashTablee.genruntimeconfig.cache
+C:\Users\PC\Documents\C# code\HashTablee\obj\Debug\net8.0\ref\HashTablee.dll

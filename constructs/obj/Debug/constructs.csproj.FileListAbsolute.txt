@@ -1,0 +1,8 @@
+C:\Users\PC\Documents\C# code\constructs\bin\Debug\constructs.exe.config
+C:\Users\PC\Documents\C# code\constructs\bin\Debug\constructs.exe
+C:\Users\PC\Documents\C# code\constructs\bin\Debug\constructs.pdb
+C:\Users\PC\Documents\C# code\constructs\obj\Debug\constructs.csproj.AssemblyReference.cache
+C:\Users\PC\Documents\C# code\constructs\obj\Debug\constructs.csproj.CoreCompileInputs.cache
+C:\Users\PC\Documents\C# code\constructs\obj\Debug\constructs.exe
+C:\Users\PC\Documents\C# code\constructs\obj\Debug\constructs.pdb
+C:\Users\PC\Documents\C# code\constructs\obj\Debug\constructs.exe.config

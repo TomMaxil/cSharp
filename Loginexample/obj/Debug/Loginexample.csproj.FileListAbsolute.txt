@@ -1,0 +1,7 @@
+C:\Users\PC\Documents\C# code\Loginexample\bin\Debug\Loginexample.exe.config
+C:\Users\PC\Documents\C# code\Loginexample\bin\Debug\Loginexample.exe
+C:\Users\PC\Documents\C# code\Loginexample\bin\Debug\Loginexample.pdb
+C:\Users\PC\Documents\C# code\Loginexample\obj\Debug\Loginexample.csproj.AssemblyReference.cache
+C:\Users\PC\Documents\C# code\Loginexample\obj\Debug\Loginexample.csproj.CoreCompileInputs.cache
+C:\Users\PC\Documents\C# code\Loginexample\obj\Debug\Loginexample.exe
+C:\Users\PC\Documents\C# code\Loginexample\obj\Debug\Loginexample.pdb

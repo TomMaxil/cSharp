@@ -1,0 +1,14 @@
+C:\Users\PC\Documents\C# code\genericClasses\bin\Debug\net8.0\genericClasses.exe
+C:\Users\PC\Documents\C# code\genericClasses\bin\Debug\net8.0\genericClasses.deps.json
+C:\Users\PC\Documents\C# code\genericClasses\bin\Debug\net8.0\genericClasses.runtimeconfig.json
+C:\Users\PC\Documents\C# code\genericClasses\bin\Debug\net8.0\genericClasses.dll
+C:\Users\PC\Documents\C# code\genericClasses\bin\Debug\net8.0\genericClasses.pdb
+C:\Users\PC\Documents\C# code\genericClasses\obj\Debug\net8.0\genericClasses.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Documents\C# code\genericClasses\obj\Debug\net8.0\genericClasses.AssemblyInfoInputs.cache
+C:\Users\PC\Documents\C# code\genericClasses\obj\Debug\net8.0\genericClasses.AssemblyInfo.cs
+C:\Users\PC\Documents\C# code\genericClasses\obj\Debug\net8.0\genericClasses.csproj.CoreCompileInputs.cache
+C:\Users\PC\Documents\C# code\genericClasses\obj\Debug\net8.0\genericClasses.dll
+C:\Users\PC\Documents\C# code\genericClasses\obj\Debug\net8.0\refint\genericClasses.dll
+C:\Users\PC\Documents\C# code\genericClasses\obj\Debug\net8.0\genericClasses.pdb
+C:\Users\PC\Documents\C# code\genericClasses\obj\Debug\net8.0\genericClasses.genruntimeconfig.cache
+C:\Users\PC\Documents\C# code\genericClasses\obj\Debug\net8.0\ref\genericClasses.dll

@@ -1,0 +1,14 @@
+C:\Users\PC\Documents\C# code\Collection\bin\Debug\net8.0\Collection.exe
+C:\Users\PC\Documents\C# code\Collection\bin\Debug\net8.0\Collection.deps.json
+C:\Users\PC\Documents\C# code\Collection\bin\Debug\net8.0\Collection.runtimeconfig.json
+C:\Users\PC\Documents\C# code\Collection\bin\Debug\net8.0\Collection.dll
+C:\Users\PC\Documents\C# code\Collection\bin\Debug\net8.0\Collection.pdb
+C:\Users\PC\Documents\C# code\Collection\obj\Debug\net8.0\Collection.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Documents\C# code\Collection\obj\Debug\net8.0\Collection.AssemblyInfoInputs.cache
+C:\Users\PC\Documents\C# code\Collection\obj\Debug\net8.0\Collection.AssemblyInfo.cs
+C:\Users\PC\Documents\C# code\Collection\obj\Debug\net8.0\Collection.csproj.CoreCompileInputs.cache
+C:\Users\PC\Documents\C# code\Collection\obj\Debug\net8.0\Collection.dll
+C:\Users\PC\Documents\C# code\Collection\obj\Debug\net8.0\refint\Collection.dll
+C:\Users\PC\Documents\C# code\Collection\obj\Debug\net8.0\Collection.pdb
+C:\Users\PC\Documents\C# code\Collection\obj\Debug\net8.0\Collection.genruntimeconfig.cache
+C:\Users\PC\Documents\C# code\Collection\obj\Debug\net8.0\ref\Collection.dll

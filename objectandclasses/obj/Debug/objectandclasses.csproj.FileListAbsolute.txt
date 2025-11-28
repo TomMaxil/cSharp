@@ -1,0 +1,8 @@
+C:\Users\PC\Documents\C# code\objectandclasses\bin\Debug\objectandclasses.exe.config
+C:\Users\PC\Documents\C# code\objectandclasses\bin\Debug\objectandclasses.exe
+C:\Users\PC\Documents\C# code\objectandclasses\bin\Debug\objectandclasses.pdb
+C:\Users\PC\Documents\C# code\objectandclasses\obj\Debug\objectandclasses.csproj.AssemblyReference.cache
+C:\Users\PC\Documents\C# code\objectandclasses\obj\Debug\objectandclasses.csproj.CoreCompileInputs.cache
+C:\Users\PC\Documents\C# code\objectandclasses\obj\Debug\objectandclasses.exe
+C:\Users\PC\Documents\C# code\objectandclasses\obj\Debug\objectandclasses.pdb
+C:\Users\PC\Documents\C# code\objectandclasses\obj\Debug\objectandclasses.exe.config

@@ -1,0 +1,8 @@
+C:\Users\PC\Documents\C# code\datetime\bin\Debug\datetime.exe.config
+C:\Users\PC\Documents\C# code\datetime\bin\Debug\datetime.exe
+C:\Users\PC\Documents\C# code\datetime\bin\Debug\datetime.pdb
+C:\Users\PC\Documents\C# code\datetime\obj\Debug\datetime.csproj.AssemblyReference.cache
+C:\Users\PC\Documents\C# code\datetime\obj\Debug\datetime.csproj.CoreCompileInputs.cache
+C:\Users\PC\Documents\C# code\datetime\obj\Debug\datetime.exe
+C:\Users\PC\Documents\C# code\datetime\obj\Debug\datetime.pdb
+C:\Users\PC\Documents\C# code\datetime\obj\Debug\datetime.exe.config

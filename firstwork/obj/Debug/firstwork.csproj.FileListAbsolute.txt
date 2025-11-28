@@ -1,0 +1,8 @@
+C:\Users\PC\Documents\C# code\firstwork\bin\Debug\firstwork.exe.config
+C:\Users\PC\Documents\C# code\firstwork\bin\Debug\firstwork.exe
+C:\Users\PC\Documents\C# code\firstwork\bin\Debug\firstwork.pdb
+C:\Users\PC\Documents\C# code\firstwork\obj\Debug\firstwork.csproj.AssemblyReference.cache
+C:\Users\PC\Documents\C# code\firstwork\obj\Debug\firstwork.csproj.CoreCompileInputs.cache
+C:\Users\PC\Documents\C# code\firstwork\obj\Debug\firstwork.exe
+C:\Users\PC\Documents\C# code\firstwork\obj\Debug\firstwork.pdb
+C:\Users\PC\Documents\C# code\firstwork\obj\Debug\firstwork.exe.config

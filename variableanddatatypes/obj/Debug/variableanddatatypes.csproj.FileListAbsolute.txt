@@ -1,0 +1,8 @@
+C:\Users\PC\Documents\C# code\variableanddatatypes\bin\Debug\variableanddatatypes.exe.config
+C:\Users\PC\Documents\C# code\variableanddatatypes\bin\Debug\variableanddatatypes.exe
+C:\Users\PC\Documents\C# code\variableanddatatypes\bin\Debug\variableanddatatypes.pdb
+C:\Users\PC\Documents\C# code\variableanddatatypes\obj\Debug\variableanddatatypes.csproj.AssemblyReference.cache
+C:\Users\PC\Documents\C# code\variableanddatatypes\obj\Debug\variableanddatatypes.csproj.CoreCompileInputs.cache
+C:\Users\PC\Documents\C# code\variableanddatatypes\obj\Debug\variableanddatatypes.exe
+C:\Users\PC\Documents\C# code\variableanddatatypes\obj\Debug\variableanddatatypes.pdb
+C:\Users\PC\Documents\C# code\variableanddatatypes\obj\Debug\variableanddatatypes.exe.config
